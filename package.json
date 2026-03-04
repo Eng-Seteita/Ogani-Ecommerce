@@ -1,0 +1,14 @@
+{
+  "name": "ogani-ecommerce-app-seteita",
+  "version": "1.0.0",
+  "description": "Professional E-commerce platform by Eng. Seteita",
+  "main": "logic.js",
+  "scripts": {
+    "test": "jest --watchAll"
+  },
+  "author": "Eng. Seteita",
+  "license": "ISC",
+  "devDependencies": {
+    "jest": "^27.4.7"
+  }
+}``
